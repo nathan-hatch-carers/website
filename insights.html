@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Insights — Hatch Carers</title>
-<meta name="description" content="How Hatch turns carer experience into insight for the out-of-home-care system, and the State of Foster Care work underway.">
+<meta name="description" content="How Hatch turns carer experience into insight for the out-of-home-care system, and the State of Carers work underway.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
@@ -16,6 +16,17 @@
   .condition p{ font-size:14.5px; color:var(--warm-grey); margin:0; }
   @media (max-width:980px){ .condition-list{ grid-template-columns:repeat(2,1fr); } }
   @media (max-width:760px){ .condition-list{ grid-template-columns:1fr; } }
+  .report-card{ background:var(--paper); border:1px solid var(--line); border-radius:20px; padding:36px 40px; display:flex; align-items:center; justify-content:space-between; gap:28px; flex-wrap:wrap; }
+  .report-card h3{ font-size:21px; margin:12px 0 8px; }
+  .report-card p{ font-size:15.5px; color:var(--warm-grey); margin:0; max-width:52ch; }
+  .report-card .cta-actions{ flex:none; }
+  .signals-intro{ font-size:16px; color:var(--warm-grey); max-width:68ch; margin:8px 0 0; }
+  .signal-list{ list-style:none; padding:0; margin:24px 0 0; display:grid; gap:14px; }
+  .signal-list li{ display:flex; gap:18px; align-items:flex-start; background:var(--paper); border:1px solid var(--line); border-left:3px solid var(--deep-blue); border-radius:12px; padding:18px 20px; }
+  .signal-num{ flex:none; width:32px; height:32px; border-radius:50%; background:var(--deep-blue); color:#fff; font-weight:700; font-size:15px; display:flex; align-items:center; justify-content:center; }
+  .signal-list h3{ font-size:16px; margin:4px 0 4px; }
+  .signal-list p{ font-size:14.5px; color:var(--warm-grey); margin:0; }
+  @media (max-width:760px){ .report-card{ flex-direction:column; align-items:flex-start; padding:28px; } }
 </style>
 </head>
 <body>
@@ -78,66 +89,94 @@
         <div class="flow-arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></div>
         <div class="flow-step"><span class="flow-index">3</span><p>Collective knowledge</p></div>
         <div class="flow-arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></div>
-        <div class="flow-step"><span class="flow-index">4</span><p>State of Foster Care insights</p></div>
+        <div class="flow-step"><span class="flow-index">4</span><p>State of Carers insights</p></div>
         <div class="flow-arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></div>
         <div class="flow-step"><span class="flow-index">5</span><p>Opportunities for system improvement</p></div>
       </div>
     </div>
   </section>
 
-  <section style="background:var(--sage-tint); border-top:1px solid var(--line); border-bottom:1px solid var(--line);">
+  <section id="state-of-carers" style="background:var(--sage-tint); border-top:1px solid var(--line); border-bottom:1px solid var(--line); scroll-margin-top:100px;">
     <div class="wrap-narrow">
-      <div class="section-head reveal">
-        <span class="eyebrow">State of Foster Care</span>
-        <h2>An emerging body of work.</h2>
+      <div class="report-card reveal">
+        <div>
+          <span class="eyebrow">2026 Carers Report &middot; Out now</span>
+          <h3>State of Carers (NSW OOHC) &mdash; Annual 01: <em>Beneath the Waterline</em></h3>
+          <p>Our first annual report on the conditions that help foster and kinship carers
+             sustain safe, stable care for children, and the early Signals that those
+             conditions are under strain. Published December 2026.</p>
+        </div>
+        <div class="cta-actions">
+          <a href="https://26561e12-23a2-4ba1-84e8-630a6f4c700a.usrfiles.com/ugd/26561e_0979b64c36914dd382bcd9f325349234.pdf" class="btn btn-primary" target="_blank" rel="noopener">Get the report (PDF)</a>
+        </div>
+      </div>
+
+      <div class="section-head reveal" style="margin-top:56px;">
+        <span class="eyebrow">State of Carers</span>
+        <h2>What keeps carers caring?</h2>
         <p>
-          Carer wellbeing is closely tied to whether care stays available. As the Hatch
-          community grows, we're developing a framework for understanding the conditions
-          that help carers keep caring, and the early signals that show when those
-          conditions are under strain.
+          The role of a foster or kinship carer has grown far beyond shelter and everyday
+          parenting. It now includes trauma-informed care, advocacy, service coordination and
+          navigating complex statutory requirements. Some of that comes with caring for children
+          with complex needs. Some of it is created by the way the system works around carers.
+        </p>
+        <p>
+          Recruiting more carers matters, but it can't fix the conditions that make caring
+          harder to sustain. In NSW in 2025&ndash;26, 806 carer household authorisations were
+          granted and 1,544 were cancelled. In DCJ's 2024 Carer Survey, 62% of carers were
+          satisfied in their role, but 49% said caring had become harder.
         </p>
       </div>
 
-      <div class="condition-list reveal">
-        <div class="condition">
-          <h3>Wellbeing</h3>
-          <p>Whether a carer has the day-to-day capacity to sustain the role.</p>
-        </div>
-        <div class="condition">
-          <h3>Agency</h3>
-          <p>Whether a carer feels able to raise a hand or ask a question.</p>
-        </div>
-        <div class="condition">
-          <h3>Support</h3>
-          <p>Whether help is actually reachable when it's needed.</p>
-        </div>
-        <div class="condition">
-          <h3>Trust</h3>
-          <p>Whether a carer believes the system will respond well to what they share.</p>
-        </div>
-      </div>
+      <h3 style="margin:40px 0 4px; font-size:19px;">Hatch Carer Signals</h3>
+      <p class="signals-intro">
+        Like a warning light on a dashboard, a Signal is a pattern that emerges when carers
+        repeatedly describe similar experiences. It tells us where to look, not necessarily
+        what we'll find. Annual 01 identifies five:
+      </p>
+      <ol class="signal-list reveal">
+        <li><span class="signal-num">1</span><div><h3>Carers are less willing to raise concerns or seek help early</h3>
+          <p>Carers weigh up the consequences of speaking up, and some limit what they share.</p></div></li>
+        <li><span class="signal-num">2</span><div><h3>Carers repeatedly following up for information, decisions or response</h3>
+          <p>Getting an answer or understanding a decision often takes repeated contact.</p></div></li>
+        <li><span class="signal-num">3</span><div><h3>Carers absorb coordination and system work beyond direct care</h3>
+          <p>Carers connect services and handle paperwork, often without the authority to make it work.</p></div></li>
+        <li><span class="signal-num">4</span><div><h3>Carers reducing what they are willing or able to take on</h3>
+          <p>Carers stay committed to the children in their care while rethinking what they can offer next.</p></div></li>
+        <li><span class="signal-num">5</span><div><h3>Carers reducing communication, openness or participation while continuing to care</h3>
+          <p>Carers keep caring but step back from engaging with the system around them.</p></div></li>
+      </ol>
+
+      <p class="signals-intro" style="margin-top:28px;">
+        The Signals come from Hatch's ongoing work with carers. That work included an analysis
+        of 47 community contributions, reviewed with two experienced carers. The community behind
+        them brings roughly 300 years of combined caring experience. The report pairs each Signal
+        with questions for service providers and a framework for working together: Shared Vision,
+        Shared Understanding, Shared Responsibility and Shared Action.
+      </p>
 
       <h3 style="margin:40px 0 4px; font-size:19px;">Where this work is up to</h3>
       <div class="status-grid reveal">
         <div class="status-card">
-          <span class="status-tag">Emerging</span>
-          <h3>The framework</h3>
-          <p>The four conditions above, and recurring themes from the community, are still being developed.</p>
+          <span class="status-tag">Published</span>
+          <h3>Annual 01</h3>
+          <p><a href="https://26561e12-23a2-4ba1-84e8-630a6f4c700a.usrfiles.com/ugd/26561e_0979b64c36914dd382bcd9f325349234.pdf" target="_blank" rel="noopener">Beneath the Waterline</a>, our initial analytical baseline and first five Signals.</p>
         </div>
         <div class="status-card">
-          <span class="status-tag">Published</span>
-          <h3>Findings</h3>
-          <p>We'll list findings here as they're ready to share responsibly.</p>
+          <span class="status-tag">Next</span>
+          <h3>Quarterly Insights</h3>
+          <p>Ongoing observation and learning from the carer community between annual reports.</p>
         </div>
         <div class="status-card">
           <span class="status-tag">Our ambition</span>
-          <h3>Ongoing reporting</h3>
-          <p>Regular State of Foster Care reporting, and constructive engagement with government and the sector.</p>
+          <h3>Future Annuals</h3>
+          <p>Deeper understanding over time, and constructive work with government and the sector.</p>
         </div>
       </div>
       <p class="note-small">
-        This work draws only on aggregated, anonymised patterns, not on identifiable
-        conversations. Patterns prompt questions; they don't on their own prove causes.
+        This work draws only on aggregated, de-identified patterns, not on identifiable
+        conversations. Signals don't establish causes, how common something is, or predictions.
+        They're a starting point for working out what's happening and what needs to change.
       </p>
     </div>
   </section>
